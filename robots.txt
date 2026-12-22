@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+anthropic
+Sitemap: https://chuanjian.li/sitemap.xml
