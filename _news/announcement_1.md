@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-12-01 09:00:00+0800
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Joined the **Centre for Frontier AI Research (CFAR), A\*STAR** in Singapore as a Research Intern!

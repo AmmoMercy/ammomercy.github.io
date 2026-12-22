@@ -1,9 +1,22 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"AST":
+  url: https://www.sciencedirect.com/journal/aerospace-science-and-technology
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"Measurement":
+  url: https://www.sciencedirect.com/journal/measurement
+  color: "#00695c"
 
-"Vision":
-  color: "#009f36"
+"J. Aircraft":
+  url: https://arc.aiaa.org/journal/ja
+  color: "#1565c0"
+
+"Electron. Lett.":
+  url: https://ietresearch.onlinelibrary.wiley.com/journal/1350911x
+  color: "#6a1b9a"
+
+"JTTE":
+  url: https://jygcxb.chd.edu.cn/
+  color: "#c62828"
+
+"Preprint":
+  color: "#546e7a"
