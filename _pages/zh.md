@@ -15,6 +15,7 @@ profile:
     <p>福州大学 计算机与大数据学院</p>
     <p>CSC 联合培养 · A*STAR CFAR（新加坡）</p>
     <p>福建 · 福州</p>
+    <p>邮箱：chuanjian.liATqq.com</p>
 
 selected_papers: true
 social: true
