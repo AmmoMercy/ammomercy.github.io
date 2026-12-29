@@ -7,7 +7,7 @@ first_name: Chuanjian
 middle_name:
 last_name: Li
 contact_note: >
-  Feel free to reach out via email (chuanjian.liATqq.com), Google Scholar, or GitHub for research discussions and collaborations.
+  Feel free to reach out via email, Google Scholar, or GitHub for research discussions and collaborations.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Academic homepage of Chuanjian Li, Ph.D. Candidate at Fuzhou University and CSC Joint Ph.D. / Research Intern at CFAR, A*STAR. Research interests include Control Engineering, ADRC, Tracking Differentiators, and AI.
 footer_text: >
@@ -35,7 +35,7 @@ repo_theme_dark: dark # https://github.com/stats-organization/github-stats-exten
 # `user@host` and no `mailto:` for harvesters to scrape, and clicking one copies
 # it to the clipboard instead of opening a mail client.
 # See "Protecting email addresses from scrapers" in docs/CUSTOMIZE.md.
-protect_email: false
+protect_email: true
 
 # Off by default: the free public github-profile-trophy instance is disabled
 # (its Vercel deployment answers HTTP 402 / DEPLOYMENT_DISABLED), so every trophy

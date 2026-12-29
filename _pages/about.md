@@ -13,7 +13,6 @@ profile:
     <p>College of Computer and Data Science</p>
     <p>Fuzhou University, Fuzhou, China</p>
     <p>CSC Joint Ph.D. & Intern, CFAR, A*STAR, Singapore</p>
-    <p>Email: chuanjian.liATqq.com</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
