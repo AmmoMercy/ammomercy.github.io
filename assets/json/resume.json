@@ -100,6 +100,12 @@
   ],
   "publications": [
     {
+      "name": "Actuator fault detection method for high-altitude chambers based on residual features and kernel density estimation",
+      "publisher": "Gas Turbine Experiment and Research",
+      "releaseDate": "2026-12",
+      "url": "https://www.sciengine.com/GTER/doi/10.3724/j.GTER.20260042"
+    },
+    {
       "name": "An output-side adaptive phase-lead compensation scheme for tracking differentiators",
       "publisher": "Measurement",
       "releaseDate": "2026-10",

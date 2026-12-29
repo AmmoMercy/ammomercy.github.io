@@ -71,6 +71,18 @@ cv:
         awarder: Challenge Cup Organizing Committee
 
     Publications:
+      - title: Actuator fault detection method for high-altitude chambers based on residual features and kernel density estimation
+        authors:
+          - Shanshan Wu
+          - Chuanjian Li
+          - Baiyi Zhang
+          - Chunyang Zhang
+          - Chao Zhai
+          - Hehong Zhang
+        publisher: Gas Turbine Experiment and Research
+        releaseDate: 2026-12
+        url: https://www.sciengine.com/GTER/doi/10.3724/j.GTER.20260042
+
       - title: An output-side adaptive phase-lead compensation scheme for tracking differentiators
         authors:
           - Chuanjian Li
